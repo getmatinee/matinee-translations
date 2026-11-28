@@ -1,0 +1,17 @@
+{
+  "Size": ["account.subtitleSize", "common.size"],
+  "More": ["common.moreActions", "phone.shellMore"],
+  "Playlists": ["common.playlists", "plugins.scope.playlists"],
+  "Wrong PIN": ["kids.wrongPin", "errors.profileWrongPin"],
+  "Enabled": ["profilePin.on", "scheduledJobs.enable"],
+  "Create account": ["register.title", "profilesAccess.createUser"],
+  "Error": ["serverLogs.levelError", "plugins.statusError"],
+  "Edit metadata": ["metadataEditor.title", "detailCommon.editMetadata"],
+  "Running": ["libraryActivity.status.running", "scheduledJobs.running"],
+  "Pending": ["libraryActivity.status.pending", "metadataReview.statusPending"],
+  "Unavailable": ["changeDetection.state.unavailable", "detailCommon.fileUnavailable"],
+  "Sign-in provider": ["plugins.scope.auth", "profilesAccess.linkProvider"],
+  "Waiting": ["downloads.fileQueued", "emailSettings.status.pending"],
+  "Locked": ["profilesAccess.badgeLocked", "mediaMetadata.lockedBadge"],
+  "Sign in": ["login.title", "login.submit"]
+}

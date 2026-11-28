@@ -1,0 +1,11 @@
+{
+  "name": "matinee-translations",
+  "version": "2.3.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-locales.mjs",
+    "test": "node --test \"scripts/*.test.mjs\""
+  }
+}
